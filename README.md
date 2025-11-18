@@ -20,3 +20,15 @@ Hover-based selection with timeout.
  Back navigation
 ▪️Synchronized UI on both webcam interface and OLED screen.
 ▪️Centered headers, responsive panel design, and smart button s
+📸 Applications
+Kiosk systems
+Touchless ATMs
+Smart public terminals
+Hygiene-critical environments (Healthcare, Labs, Restaurants)
+
+This project helped me improve in:
+ ✔ Human–Computer Interaction
+ ✔ Embedded Systems
+ ✔ UI/UX for hardware interfaces
+ ✔ Python–microcontroller integration
+ ✔ I²C communication
